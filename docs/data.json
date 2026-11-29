@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T05:03:35.095Z",
+  "updated": "2026-11-29T05:17:03.794Z",
   "tasks": [
+    {
+      "id": "17tx4wxudy8",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Other",
+      "summary": "Nylon strap fell on iron and melted",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Other\nSummary:  Nylon strap fell on iron and melted\nAdditional Info:  I think it’s the Hamilton Beach. It got to close to my bag and a strap fell onto the hot iron and melted. Not sure how to clean it off. I labeled it with a yellow tag. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795928687107559\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795928687107559",
+      "created": "2026-11-29T05:04:46.606Z"
+    },
     {
       "id": "17tx4wxudvh",
       "workspace": "Woodshop",
