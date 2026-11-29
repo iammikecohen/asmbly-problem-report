@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T20:31:47.960Z",
+  "updated": "2026-11-29T20:46:41.285Z",
   "tasks": [
+    {
+      "id": "17tx4wxueh7",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Drum Sander - Supermax 25/50",
+      "summary": "Blast gate not opening when on",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Drum Sander - Supermax 25/50\nSummary:  Blast gate not opening when on\nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984444074389\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984444074389",
+      "created": "2026-11-29T20:34:03.397Z"
+    },
     {
       "id": "17tx4wxueh3",
       "workspace": "Woodshop",
