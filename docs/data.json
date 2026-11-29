@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T20:17:01.664Z",
+  "updated": "2026-11-29T20:31:47.960Z",
   "tasks": [
+    {
+      "id": "17tx4wxueh3",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Laguna Swift CNC 5x10",
+      "summary": "Plastic shroud broken",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Swift CNC 5x10\nSummary:  Plastic shroud broken\nAdditional Info:  The shroud that surrounds the tool is broken. One side is held on with tape. The tape often fails.\n\nDiscourse Link: https://yo.asmbly.org/t/11-29-2026-1441-woodshop-laguna-swift-cnc-5x10/16957\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984189775049\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/11-29-2026-1441-woodshop-laguna-swift-cnc-5x10/16957",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984189775049",
+      "created": "2026-11-29T20:29:48.492Z"
+    },
     {
       "id": "17tx4wxue9b",
       "workspace": "Woodshop",
@@ -1886,18 +1898,6 @@
       "created": "2026-06-29T23:14:00.733Z"
     },
     {
-      "id": "86aj994yb",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Laguna Swift CNC 5x10",
-      "summary": "Unable to get the bit out of the cnc",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Swift CNC 5x10\nSummary:  Unable to get the bit out of the cnc\nAdditional Info:  I have a 1/4” end mill in the cnc that won’t come out with the normal amount of force. I didn’t want to damage the equipment by forcing it. Would appreciate tips for next time!\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1782713397783769\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1782713397783769",
-      "created": "2026-06-29T06:09:57.310Z"
-    },
-    {
       "id": "86aj8zp7j",
       "workspace": "Uncategorized",
       "workspace_slug": "uncategorized",
@@ -2052,18 +2052,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1781382020179409",
       "created": "2026-06-13T20:20:19.771Z"
-    },
-    {
-      "id": "86ahzze3m",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Laguna Swift CNC 5x10",
-      "summary": "CNC controller will not turn on",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Swift CNC 5x10\nSummary:  CNC controller will not turn on\nAdditional Info:  Bottom switch turned to on, power key turned to 1, chiller turns on, pushing g the green button does nothing. Tried engaging and then disengaging the estop- still nothing\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1781131850704719\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1781131850704719",
-      "created": "2026-06-10T22:50:50.131Z"
     },
     {
       "id": "86ahzd5fa",
