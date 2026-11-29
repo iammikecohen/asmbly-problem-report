@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T03:03:33.847Z",
+  "updated": "2026-11-29T03:20:25.049Z",
   "tasks": [
+    {
+      "id": "17tx4wxudvh",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Felder RL 350 Main Shop Dust Collector",
+      "summary": "DC not shutting off",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Felder RL 350 Main Shop Dust Collector\nSummary:  DC not shutting off\nAdditional Info:  No one is using tools in the woodshop but the dust collector isn’t turning itself off. \n\nDiscourse Link: https://yo.asmbly.org/t/11-28-2026-2148-woodshop-felder-rl-350-main-shop-dust-collector/16954\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795921556756539\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/11-28-2026-2148-woodshop-felder-rl-350-main-shop-dust-collector/16954",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795921556756539",
+      "created": "2026-11-29T03:05:55.597Z"
+    },
     {
       "id": "17tx4wxudpp",
       "workspace": "Woodshop",
