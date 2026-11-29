@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T00:55:44.659Z",
+  "updated": "2026-11-29T01:04:55.262Z",
   "tasks": [
+    {
+      "id": "17tx4wxudpp",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Table Saw 2 - Sawstop",
+      "summary": "Handle on blade angle adjust is loose",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Table Saw 2 - Sawstop\nSummary:  Handle on blade angle adjust is loose\nAdditional Info:  Also could not adjust blade to a full 45\n\nDiscourse Link: https://yo.asmbly.org/t/11-28-2026-1845-woodshop-table-saw-2-sawstop/16953\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795913872082229\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/11-28-2026-1845-woodshop-table-saw-2-sawstop/16953",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795913872082229",
+      "created": "2026-11-29T00:57:51.162Z"
+    },
     {
       "id": "17tx4wxuct1",
       "workspace": "Woodshop",
