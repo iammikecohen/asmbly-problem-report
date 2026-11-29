@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T16:31:54.649Z",
+  "updated": "2026-11-29T16:46:43.868Z",
   "tasks": [
+    {
+      "id": "17tx4wxue9b",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "24\" Resaw Band Saw - Grizzly G0569",
+      "summary": "Blade",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  24\" Resaw Band Saw - Grizzly G0569\nSummary:  Blade\nAdditional Info:  Dull blade needs to be replaced\n\nDiscourse Link: https://yo.asmbly.org/t/11-29-2026-1001-woodshop-24-resaw-band-saw-grizzly-g0569/16955\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795970469280169\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/11-29-2026-1001-woodshop-24-resaw-band-saw-grizzly-g0569/16955",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795970469280169",
+      "created": "2026-11-29T16:41:08.085Z"
+    },
     {
       "id": "17tx4wxudy8",
       "workspace": "Woodshop",
