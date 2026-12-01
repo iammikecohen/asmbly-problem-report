@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-01T23:03:59.417Z",
+  "updated": "2026-12-01T23:19:53.552Z",
   "tasks": [
+    {
+      "id": "17tx4wxuwm1",
+      "workspace": "Lasers",
+      "workspace_slug": "lasers",
+      "equipment": "Tarkin",
+      "summary": "Ran out of sheet plywood.",
+      "description": "Problem Type: Supplies\nWorkspace:  Lasers\nAsset:  Tarkin\nSummary:  Ran out of sheet plywood.\nAdditional Info:  \n\nDiscourse Link: https://yo.asmbly.org/t/12-1-2026-1723-lasers-tarkin/16983\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796166570166699\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-1-2026-1723-lasers-tarkin/16983",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796166570166699",
+      "created": "2026-12-01T23:09:29.279Z"
+    },
     {
       "id": "17tx4wxup0p",
       "workspace": "Woodshop",
