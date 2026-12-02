@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:48:24.453Z",
+  "updated": "2026-12-02T22:04:39.112Z",
   "tasks": [
     {
       "id": "17tx4wxv4ab",
@@ -36,18 +36,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188436655739",
       "created": "2026-12-02T05:13:56.200Z"
-    },
-    {
-      "id": "17tx4wxuyy1",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Router Table, Router and lift",
-      "summary": "Router table lift",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Router Table, Router and lift\nSummary:  Router table lift \nAdditional Info:  The lift locked up while lowering the bit into place. It would not move after it stopped, would not lock, unlock, raise or lower. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188360963449\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188360963449",
-      "created": "2026-12-02T05:12:40.462Z"
     },
     {
       "id": "17tx4wxuwm1",
@@ -96,18 +84,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796002295817469",
       "created": "2026-11-30T01:31:34.820Z"
-    },
-    {
-      "id": "17tx4wxueh7",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Drum Sander - Supermax 25/50",
-      "summary": "Blast gate not opening when on",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Drum Sander - Supermax 25/50\nSummary:  Blast gate not opening when on\nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984444074389\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984444074389",
-      "created": "2026-11-29T20:34:03.397Z"
     },
     {
       "id": "17tx4wxueh3",
@@ -240,30 +216,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795579111702179",
       "created": "2026-11-25T03:58:31.259Z"
-    },
-    {
-      "id": "17tx4wxtyu8",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Other",
-      "summary": "The garage door was not opening",
-      "description": "Problem Type: Facilities\nWorkspace:  Woodshop\nAsset:  Other\nSummary:  The garage door was not opening\nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795576679861639\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "in progress",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795576679861639",
-      "created": "2026-11-25T03:17:59.419Z"
-    },
-    {
-      "id": "17tx4wxtyg8",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Other",
-      "summary": "Wood shop roll up door",
-      "description": "Problem Type: Facilities\nWorkspace:  Woodshop\nAsset:  Other\nSummary:  Wood shop roll up door\nAdditional Info:  Not rolling up!\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795566001559339\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "in progress",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795566001559339",
-      "created": "2026-11-25T00:20:01.054Z"
     },
     {
       "id": "17tx4wxtyee",
