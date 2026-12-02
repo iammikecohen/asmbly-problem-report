@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-02T19:04:30.001Z",
+  "updated": "2026-12-02T19:21:05.828Z",
   "tasks": [
+    {
+      "id": "17tx4wxv4ab",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Dorian",
+      "summary": "Smashed focus tool",
+      "description": "Problem Type: Equipment\nWorkspace:  \nAsset:  Dorian\nSummary:  Smashed focus tool\nAdditional Info:  Focus tool got smashed, damaging the top seam, doesn’t seat properly anymore / needs to be reprinted. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796238478956629\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796238478956629",
+      "created": "2026-12-02T19:07:58.306Z"
+    },
+    {
+      "id": "17tx4wxv4a5",
+      "workspace": "Lasers",
+      "workspace_slug": "lasers",
+      "equipment": "Tarkin",
+      "summary": "Focus tool destroyed",
+      "description": "Problem Type: Equipment\nWorkspace:  Lasers\nAsset:  Tarkin\nSummary:  Focus tool destroyed\nAdditional Info:  Smashed at the top, delaminating at bottom & cracked in half, all of which affect focusing. Needs to be reprinted. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796238407019629\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796238407019629",
+      "created": "2026-12-02T19:06:46.094Z"
+    },
     {
       "id": "17tx4wxuyy2",
       "workspace": "Woodshop",
