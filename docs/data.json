@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-02T15:04:21.228Z",
+  "updated": "2026-12-02T15:21:27.819Z",
   "tasks": [
+    {
+      "id": "17tx4wxv0tk",
+      "workspace": "Lasers",
+      "workspace_slug": "lasers",
+      "equipment": "Unknown Equipment",
+      "summary": "I can not log into Skedda",
+      "description": "Problem Type: Other\nWorkspace:  Lasers\nAsset:  \nSummary:  I can not log into Skedda\nAdditional Info:  I am a member and have taken the large laser class\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796224581813329\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796224581813329",
+      "created": "2026-12-02T15:16:21.205Z"
+    },
     {
       "id": "17tx4wxuyy3",
       "workspace": "Woodshop",
