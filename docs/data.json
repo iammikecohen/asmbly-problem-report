@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-02T05:04:22.756Z",
+  "updated": "2026-12-02T05:23:41.063Z",
   "tasks": [
+    {
+      "id": "17tx4wxuyy3",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Belt / Disc Combo Sander - Powermatic",
+      "summary": "Paper need replaced",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Belt / Disc Combo Sander - Powermatic\nSummary:  Paper need replaced\nAdditional Info:  Bothe belt and disc paper need to be replaced as of 11/29\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188597532279\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188597532279",
+      "created": "2026-12-02T05:16:36.872Z"
+    },
+    {
+      "id": "17tx4wxuyy2",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Oscillating Spindle Sander - Delta",
+      "summary": "Oil leak",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Oscillating Spindle Sander - Delta\nSummary:  Oil leak\nAdditional Info:  Motor case appears to be leaking oil.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188436655739\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188436655739",
+      "created": "2026-12-02T05:13:56.200Z"
+    },
+    {
+      "id": "17tx4wxuyy1",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Router Table, Router and lift",
+      "summary": "Router table lift",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Router Table, Router and lift\nSummary:  Router table lift \nAdditional Info:  The lift locked up while lowering the bit into place. It would not move after it stopped, would not lock, unlock, raise or lower. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188360963449\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796188360963449",
+      "created": "2026-12-02T05:12:40.462Z"
+    },
     {
       "id": "17tx4wxuwm1",
       "workspace": "Lasers",
