@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-03T03:05:11.092Z",
+  "updated": "2026-12-03T03:26:52.548Z",
   "tasks": [
+    {
+      "id": "17tx4wxv5u0",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "BambuLabs P1S - Athena",
+      "summary": "Broken filament stuck in tube",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  BambuLabs P1S - Athena\nSummary:  Broken filament stuck in tube\nAdditional Info:  A piece of filament a few inches long broke off and now seems to be stuck in the ams. It tries to unload it be can’t and can’t seem to load filament in the other slots\n\nDiscourse Link: https://yo.asmbly.org/t/12-2-2026-2135-3d-printing-bambulabs-p1s-athena/16992\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796267621976149\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-2-2026-2135-3d-printing-bambulabs-p1s-athena/16992",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796267621976149",
+      "created": "2026-12-03T03:13:40.896Z"
+    },
     {
       "id": "17tx4wxv4ab",
       "workspace": "Uncategorized",
