@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-05T01:18:23.420Z",
+  "updated": "2026-12-05T01:33:16.336Z",
   "tasks": [
+    {
+      "id": "17tx4wxvwb1",
+      "workspace": "Lasers",
+      "workspace_slug": "lasers",
+      "equipment": "Dorian",
+      "summary": "Laser not cutting",
+      "description": "Problem Type: Equipment\nWorkspace:  Lasers\nAsset:  Dorian\nSummary:  Laser not cutting\nAdditional Info:  I turned it off and reported but no success I was cutting everything fine and I started my new cut. I was able to Frame but could not cut the object. I kept getting the connection to the laser was lost. Check the cable, power or network connection\n\nDiscourse Link: https://yo.asmbly.org/t/12-4-2026-1954-lasers-dorian/17000\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796434021088359\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-4-2026-1954-lasers-dorian/17000",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796434021088359",
+      "created": "2026-12-05T01:27:00.062Z"
+    },
     {
       "id": "17tx4wxvw3d",
       "workspace": "Woodshop",
