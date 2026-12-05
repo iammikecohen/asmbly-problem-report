@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:07:53.694Z",
+  "updated": "2026-12-05T00:36:44.930Z",
   "tasks": [
     {
       "id": "17tx4wxvw3d",
@@ -72,18 +72,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796089511254479",
       "created": "2026-12-01T01:45:10.681Z"
-    },
-    {
-      "id": "17tx4wxuh5f",
-      "workspace": "3D Printing",
-      "workspace_slug": "3d-printing",
-      "equipment": "Prusa XL",
-      "summary": "Extruder motor not spinning",
-      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Prusa XL\nSummary:  Extruder motor not spinning\nAdditional Info:  Came in and the print was stopped with a red error screen: Extruder motor is not spinning on tool 3. The QR code took me to a diagnostic page that says \"This problem occurs due to increased resistance between the Dwarf and the cable connector, caused by the cable and connector being held too firmly in position.\" Error code: 17536. It suggests removing the dwarf cover and/or cover connector as \"it might hold the cable and connector too firmly\", and running a test print. I didn't try any of the suggested troubleshooting.\n\nDiscourse Link: https://yo.asmbly.org/t/11-30-2026-854-3d-printing-prusa-xl/16961\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796049246938619\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/11-30-2026-854-3d-printing-prusa-xl/16961",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796049246938619",
-      "created": "2026-11-30T14:34:05.758Z"
     },
     {
       "id": "17tx4wxueh3",
