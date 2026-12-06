@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-05T23:46:42.489Z",
+  "updated": "2026-12-06T00:08:08.365Z",
   "tasks": [
+    {
+      "id": "17tx4wxvxd0",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "General Computer 1",
+      "summary": "Spindle carriage hits side of gantry",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  General Computer 1\nSummary:  Spindle carriage hits side of gantry\nAdditional Info:  When pressing \"all access home,\" the spindle carriage strikes the left side of the Gantry frame and continues pressing and stressing the motor until user intervenes.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796514903797719\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796514903797719",
+      "created": "2026-12-05T23:55:03.324Z"
+    },
     {
       "id": "17tx4wxvwb1",
       "workspace": "Lasers",
