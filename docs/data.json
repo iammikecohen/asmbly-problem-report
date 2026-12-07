@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-07T03:35:39.558Z",
+  "updated": "2026-12-07T03:46:24.362Z",
   "tasks": [
+    {
+      "id": "17tx4wxw1w4",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "Prusa MK3S+ - Sun Wukong",
+      "summary": "\"y crash detected\" error",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Prusa MK3S+ - Sun Wukong\nSummary:  \"y crash detected\" error\nAdditional Info:  Print errored after first few layers then on attempt to print again the \"y crash detected\" error displayed. Unable to enter settings screen and printer asks to \"Please open idler and remove filament manually\" when going through the tune screen.\n\nDiscourse Link: https://yo.asmbly.org/t/12-6-2026-2101-3d-printing-prusa-mk3s-sun-wukong/17008\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796614929292999\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-6-2026-2101-3d-printing-prusa-mk3s-sun-wukong/17008",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796614929292999",
+      "created": "2026-12-07T03:42:08.000Z"
+    },
     {
       "id": "17tx4wxvykf",
       "workspace": "Woodshop",
