@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-07T02:04:48.567Z",
+  "updated": "2026-12-07T02:23:26.075Z",
   "tasks": [
+    {
+      "id": "17tx4wxvykf",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Laguna Swift CNC 5x10",
+      "summary": "Collet and V-bit stuck in spindle",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Swift CNC 5x10\nSummary:  Collet and V-bit stuck in spindle\nAdditional Info:  During a tool change, the nut came off, but the collet and my V-bit stayed in the spindle. I lightly gripped the bit with pliers, but it didn’t budge. I suspect the collet wasn’t fully seated in the nut when I tightened it during an earlier tool change. It may be a simple fix, so I left both in place to avoid forcing anything. Could someone take a look?\n\nDiscourse Link: https://yo.asmbly.org/t/12-6-2026-2053-woodshop-laguna-swift-cnc-5x10/17007\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796609819750219\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-6-2026-2053-woodshop-laguna-swift-cnc-5x10/17007",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796609819750219",
+      "created": "2026-12-07T02:16:58.707Z"
+    },
     {
       "id": "17tx4wxvxd0",
       "workspace": "Woodshop",
