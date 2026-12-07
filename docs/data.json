@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:03:24.770Z",
+  "updated": "2026-12-07T15:17:58.570Z",
   "tasks": [
     {
       "id": "17tx4wxw1w4",
@@ -132,18 +132,6 @@
       "discourse_url": "https://yo.asmbly.org/t/11-29-2026-1441-woodshop-laguna-swift-cnc-5x10/16957",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795984189775049",
       "created": "2026-11-29T20:29:48.492Z"
-    },
-    {
-      "id": "17tx4wxue9b",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "24\" Resaw Band Saw - Grizzly G0569",
-      "summary": "Blade",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  24\" Resaw Band Saw - Grizzly G0569\nSummary:  Blade\nAdditional Info:  Dull blade needs to be replaced\n\nDiscourse Link: https://yo.asmbly.org/t/11-29-2026-1001-woodshop-24-resaw-band-saw-grizzly-g0569/16955\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795970469280169\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/11-29-2026-1001-woodshop-24-resaw-band-saw-grizzly-g0569/16955",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795970469280169",
-      "created": "2026-11-29T16:41:08.085Z"
     },
     {
       "id": "17tx4wxudy8",
@@ -588,18 +576,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1794154357225279",
       "created": "2026-11-08T16:12:36.737Z"
-    },
-    {
-      "id": "17tx4wxpktg",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Belt Sander - Large 36\" Powermatic",
-      "summary": "Belt ripped but useable. Replace?",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Belt Sander - Large 36\" Powermatic\nSummary:  Belt ripped but useable. Replace?\nAdditional Info:  A piece of the belt has been ripped out, but the belt still seems useable. Shall I replace the belt or just mark the unusable spot on the infeed side?\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1794099217809709\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1794099217809709",
-      "created": "2026-11-08T00:53:37.039Z"
     },
     {
       "id": "17tx4wxpkn8",
