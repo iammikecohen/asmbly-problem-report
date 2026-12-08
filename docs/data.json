@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-08T00:07:56.518Z",
+  "updated": "2026-12-08T00:36:30.388Z",
   "tasks": [
+    {
+      "id": "17tx4wxwqxq",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Drill Press 20\" - Powermatic",
+      "summary": "Angle on table won’t lock at zero",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Drill Press 20\" - Powermatic\nSummary:  Angle on table won’t lock at zero\nAdditional Info:  I tilted the drill press table to make a 45 degree hole then returned it to 0 and tightened the screw handle underneath the table, but the table tilts when pressure is put on it, not sure how to lock it down at 0, yellow tagged (thought I submitted this earlier today, but I guess it didn't post)\n\nDiscourse Link: https://yo.asmbly.org/t/12-7-2026-1819-woodshop-drill-press-20-powermatic/17015\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796689106407049\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-7-2026-1819-woodshop-drill-press-20-powermatic/17015",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796689106407049",
+      "created": "2026-12-08T00:18:25.045Z"
+    },
     {
       "id": "17tx4wxwq5h",
       "workspace": "Woodshop",
