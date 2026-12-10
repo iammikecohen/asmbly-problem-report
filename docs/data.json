@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-10T15:03:54.752Z",
+  "updated": "2026-12-10T15:19:31.821Z",
   "tasks": [
+    {
+      "id": "17tx4wxxxn8",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Belt Sander - Large 36\" Powermatic",
+      "summary": "Appears to be a worn spot on a roller",
+      "description": "Problem Type: Equipment\nWorkspace:  \nAsset:  Belt Sander - Large 36\" Powermatic\nSummary:  Appears to be a worn spot on a roller\nAdditional Info:  The spot is roughly marked with a yellow tag on the outside. It appears that it might be worn on the roller, which is causing a slight raise or bump on a piece that's put through. Not very obvious for small pieces, but for a large panel it can be felt.\n\nDiscourse Link: https://yo.asmbly.org/t/12-10-2026-928-belt-sander-large-36-powermatic/17029\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796915676278419\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-10-2026-928-belt-sander-large-36-powermatic/17029",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796915676278419",
+      "created": "2026-12-10T15:14:35.373Z"
+    },
     {
       "id": "17tx4wxxftj",
       "workspace": "Woodshop",
