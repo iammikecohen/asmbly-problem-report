@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11T01:25:15.447Z",
+  "updated": "2026-12-11T01:36:47.604Z",
   "tasks": [
+    {
+      "id": "17tx4wxyc9r",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Edge Sander - South Bend",
+      "summary": "Squeaking",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Edge Sander - South Bend\nSummary:  Squeaking \nAdditional Info:  When running it is squeaky.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796952977570149\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796952977570149",
+      "created": "2026-12-11T01:36:17.196Z"
+    },
     {
       "id": "17tx4wxxxn8",
       "workspace": "Uncategorized",
