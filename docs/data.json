@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11T19:46:41.223Z",
+  "updated": "2026-12-11T20:03:43.887Z",
   "tasks": [
+    {
+      "id": "17tx4wxygya",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Laguna Swift CNC 5x10",
+      "summary": "Large CNC is inoperable",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Swift CNC 5x10\nSummary:  Large CNC is inoperable \nAdditional Info:  It is shaking when going to the home position. Red tagging, should not be used until someone can look at it. \n\nDiscourse Link: https://yo.asmbly.org/t/12-11-2026-1429-woodshop-laguna-swift-cnc-5x10/17034\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797019237995809\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-11-2026-1429-woodshop-laguna-swift-cnc-5x10/17034",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797019237995809",
+      "created": "2026-12-11T20:00:36.776Z"
+    },
     {
       "id": "17tx4wxyf37",
       "workspace": "Uncategorized",
