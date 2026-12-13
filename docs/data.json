@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-13T20:32:44.906Z",
+  "updated": "2026-12-13T20:46:39.805Z",
   "tasks": [
+    {
+      "id": "17tx4wxykdh",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Laguna Small CNC",
+      "summary": "Controller won’t read thumb drive.",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Small CNC\nSummary:  Controller won’t read thumb drive.\nAdditional Info:  \n\nDiscourse Link: https://yo.asmbly.org/t/12-13-2026-1443-woodshop-laguna-small-cnc/17040\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797194390592169\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-13-2026-1443-woodshop-laguna-small-cnc/17040",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797194390592169",
+      "created": "2026-12-13T20:39:49.475Z"
+    },
     {
       "id": "17tx4wxyk5c",
       "workspace": "Uncategorized",
