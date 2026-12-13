@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:03:03.896Z",
+  "updated": "2026-12-13T19:16:43.160Z",
   "tasks": [
     {
       "id": "17tx4wxyk5c",
@@ -216,18 +216,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795819509134769",
       "created": "2026-11-27T22:45:08.365Z"
-    },
-    {
-      "id": "17tx4wxu8ab",
-      "workspace": "3D Printing",
-      "workspace_slug": "3d-printing",
-      "equipment": "BambuLabs P1S - Hanuman",
-      "summary": "AMS not working",
-      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  BambuLabs P1S - Hanuman\nSummary:  AMS not working\nAdditional Info:  AMS on printer setting says “Printer is abnormal; Unable to operate”. Filament is not being pulled through. \n\nDiscourse Link: https://yo.asmbly.org/t/11-26-2026-1442-3d-printing-bambulabs-p1s-hanuman/16944\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795725169607999\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/11-26-2026-1442-3d-printing-bambulabs-p1s-hanuman/16944",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795725169607999",
-      "created": "2026-11-26T20:32:48.708Z"
     },
     {
       "id": "17tx4wxu4p1",
@@ -564,18 +552,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1794158657614449",
       "created": "2026-11-08T17:24:17.077Z"
-    },
-    {
-      "id": "17tx4wxpma0",
-      "workspace": "3D Printing",
-      "workspace_slug": "3d-printing",
-      "equipment": "BambuLabs P1S - Hanuman",
-      "summary": "Goop on the extruder",
-      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  BambuLabs P1S - Hanuman\nSummary:  Goop on the extruder\nAdditional Info:  Printed fine but material is on the heartbreak and the show fell off during my print. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1794154357225279\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1794154357225279",
-      "created": "2026-11-08T16:12:36.737Z"
     },
     {
       "id": "17tx4wxpkn8",
@@ -1130,18 +1106,6 @@
       "created": "2026-10-03T17:39:29.784Z"
     },
     {
-      "id": "86akt1hwy",
-      "workspace": "3D Printing",
-      "workspace_slug": "3d-printing",
-      "equipment": "Elegoo Resin Printer - Dione",
-      "summary": "Detail growth. Producing rough parts.",
-      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Elegoo Resin Printer - Dione\nSummary:  Detail growth. Producing rough parts. \nAdditional Info:  Doing calibrations to try to find the root. \n\nDiscourse Link: https://yo.asmbly.org/t/10-3-2026-920-3d-printing-elegoo-resin-printer-dione/16671\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1791038786928989\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/10-3-2026-920-3d-printing-elegoo-resin-printer-dione/16671",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1791038786928989",
-      "created": "2026-10-03T14:46:25.997Z"
-    },
-    {
       "id": "86akt1end",
       "workspace": "General Areas",
       "workspace_slug": "general-areas",
@@ -1524,18 +1488,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1787016938940459",
       "created": "2026-08-18T01:35:38.495Z"
-    },
-    {
-      "id": "86ak1dwpe",
-      "workspace": "3D Printing",
-      "workspace_slug": "3d-printing",
-      "equipment": "Prusa XL",
-      "summary": "Left side filament sensors not working",
-      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Prusa XL\nSummary:  Left side filament sensors not working\nAdditional Info:  Printer may claim that it is not calibrated. Actually, just those sensors have failed calibration. The printer is fine to print with.\n\nDiscourse Link: https://yo.asmbly.org/t/8-16-2026-1753-3d-printing-prusa-xl/16417\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1786918021485629\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "parts ordered",
-      "discourse_url": "https://yo.asmbly.org/t/8-16-2026-1753-3d-printing-prusa-xl/16417",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1786918021485629",
-      "created": "2026-08-16T22:07:00.255Z"
     },
     {
       "id": "86ak1dr80",
