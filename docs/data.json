@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:31:56.428Z",
+  "updated": "2026-12-13T23:46:37.648Z",
   "tasks": [
     {
       "id": "17tx4wxykdh",
@@ -2316,18 +2316,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1778026284843649",
       "created": "2026-05-06T00:11:24.361Z"
-    },
-    {
-      "id": "86ah2c3m0",
-      "workspace": "3D Printing",
-      "workspace_slug": "3d-printing",
-      "equipment": "Prusa XL",
-      "summary": "Extruder 5 is badly aligned",
-      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Prusa XL\nSummary:  Extruder 5 is badly aligned\nAdditional Info:  \n\nDiscourse Link: https://yo.asmbly.org/t/4-23-2026-1503-3d-printing-prusa-xl/15704\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1776975971166179\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/4-23-2026-1503-3d-printing-prusa-xl/15704",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1776975971166179",
-      "created": "2026-04-23T20:26:09.875Z"
     },
     {
       "id": "86agvqmdx",
