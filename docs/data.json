@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-14T02:50:49.347Z",
+  "updated": "2026-12-14T03:05:35.174Z",
   "tasks": [
+    {
+      "id": "17tx4wxym61",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "14\" Bandsaw 2 - Grizzly",
+      "summary": "Broken Blade",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Broken Blade\nAdditional Info:  This time I wasn’t even running any wood through it, it just started skipping when I turned it on and when I tried to slow it down (gently) with the foot brake I heard it snap. I think I’m cursed. But, in case the one this morning was because of small pieces falling and getting caught, I’m going to clamp a large 1/8” spoil board with a narrower groove to eliminate as much of the debris as possible. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797217024045969\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797217024045969",
+      "created": "2026-12-14T02:57:03.613Z"
+    },
     {
       "id": "17tx4wxykdh",
       "workspace": "Woodshop",
