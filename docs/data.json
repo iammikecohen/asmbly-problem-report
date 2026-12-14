@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-14T15:03:45.953Z",
+  "updated": "2026-12-14T15:21:12.101Z",
   "tasks": [
+    {
+      "id": "17tx4wxyqk7",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Belt / Disc Combo Sander - Powermatic",
+      "summary": "belt/disc",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Belt / Disc Combo Sander - Powermatic\nSummary:  belt/disc\nAdditional Info:  both are worn out and need to be replaced\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797261109535199\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797261109535199",
+      "created": "2026-12-14T15:11:49.196Z"
+    },
+    {
+      "id": "17tx4wxyqau",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Edge Sander - South Bend",
+      "summary": "belt",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Edge Sander - South Bend\nSummary:  belt\nAdditional Info:  found belt ripped during sander class, part of belt was over behind small CNC, also left dirty and covered in saw dust\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797260911471849\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797260911471849",
+      "created": "2026-12-14T15:08:31.065Z"
+    },
     {
       "id": "17tx4wxym61",
       "workspace": "Woodshop",
@@ -24,18 +48,6 @@
       "discourse_url": "https://yo.asmbly.org/t/12-13-2026-1443-woodshop-laguna-small-cnc/17040",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797194390592169",
       "created": "2026-12-13T20:39:49.475Z"
-    },
-    {
-      "id": "17tx4wxyk5c",
-      "workspace": "Uncategorized",
-      "workspace_slug": "uncategorized",
-      "equipment": "Horizontal Bandsaw - Central Machinery",
-      "summary": "stopped cutting.",
-      "description": "Problem Type: Equipment\nWorkspace:  Metal Shop\nAsset:  Horizontal Bandsaw - Central Machinery\nSummary:  stopped cutting.\nAdditional Info:  While cutting a metal tube during safety class, the blade stopped. Fluid was running. Everything looked good. There appears to be a kink in the blade \n\nDiscourse Link: https://yo.asmbly.org/t/12-13-2026-1022-metal-shop-horizontal-bandsaw-central-machinery/17038\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797179969175899\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/12-13-2026-1022-metal-shop-horizontal-bandsaw-central-machinery/17038",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797179969175899",
-      "created": "2026-12-13T16:39:28.213Z"
     },
     {
       "id": "17tx4wxyk1a",
