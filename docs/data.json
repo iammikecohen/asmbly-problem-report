@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-14T21:46:41.464Z",
+  "updated": "2026-12-14T22:03:43.484Z",
   "tasks": [
+    {
+      "id": "17tx4wxyw5c",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "14\" Bandsaw 2 - Grizzly",
+      "summary": "Blast Gate stays open",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Blast Gate stays open\nAdditional Info:  Despite the toll turning on or off, the gate always stays open. I don't see any movement with it.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797285259422029\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797285259422029",
+      "created": "2026-12-14T21:54:19.062Z"
+    },
     {
       "id": "17tx4wxyqk7",
       "workspace": "Woodshop",
