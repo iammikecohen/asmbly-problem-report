@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-15T17:18:37.403Z",
+  "updated": "2026-12-15T17:32:29.275Z",
   "tasks": [
+    {
+      "id": "17tx4wxz8rp",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Copco Compressor / Shop Compressed Air",
+      "summary": "Air compressor out",
+      "description": "Problem Type: Equipment\nWorkspace:  Metal Shop\nAsset:  Copco Compressor / Shop Compressed Air\nSummary:  Air compressor out\nAdditional Info:  Air compressor not working\n\nDiscourse Link: https://yo.asmbly.org/t/12-15-2026-1135-metal-shop-copco-compressor-shop-compressed-air/17051\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797355302042039\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-15-2026-1135-metal-shop-copco-compressor-shop-compressed-air/17051",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797355302042039",
+      "created": "2026-12-15T17:21:41.108Z"
+    },
     {
       "id": "17tx4wxyw5c",
       "workspace": "Woodshop",
