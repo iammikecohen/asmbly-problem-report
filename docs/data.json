@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:31:42.501Z",
+  "updated": "2026-12-16T14:46:49.185Z",
   "tasks": [
     {
       "id": "17tx4wxyw5c",
@@ -38,18 +38,6 @@
       "created": "2026-12-14T15:08:31.065Z"
     },
     {
-      "id": "17tx4wxym61",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "14\" Bandsaw 2 - Grizzly",
-      "summary": "Broken Blade",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Broken Blade\nAdditional Info:  This time I wasn’t even running any wood through it, it just started skipping when I turned it on and when I tried to slow it down (gently) with the foot brake I heard it snap. I think I’m cursed. But, in case the one this morning was because of small pieces falling and getting caught, I’m going to clamp a large 1/8” spoil board with a narrower groove to eliminate as much of the debris as possible. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797217024045969\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797217024045969",
-      "created": "2026-12-14T02:57:03.613Z"
-    },
-    {
       "id": "17tx4wxykdh",
       "workspace": "Woodshop",
       "workspace_slug": "woodshop",
@@ -60,18 +48,6 @@
       "discourse_url": "https://yo.asmbly.org/t/12-13-2026-1443-woodshop-laguna-small-cnc/17040",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797194390592169",
       "created": "2026-12-13T20:39:49.475Z"
-    },
-    {
-      "id": "17tx4wxyk1a",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "14\" Bandsaw 1 - Grizzly",
-      "summary": "Blade snapped",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 1 - Grizzly\nSummary:  Blade snapped\nAdditional Info:  Blade snapped while running through 1/4” cherry. \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797169105870349\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797169105870349",
-      "created": "2026-12-13T13:38:25.420Z"
     },
     {
       "id": "17tx4wxyc9r",
@@ -96,18 +72,6 @@
       "discourse_url": "https://yo.asmbly.org/t/12-10-2026-928-belt-sander-large-36-powermatic/17029",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796915676278419",
       "created": "2026-12-10T15:14:35.373Z"
-    },
-    {
-      "id": "17tx4wxwqxq",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Drill Press 20\" - Powermatic",
-      "summary": "Angle on table won’t lock at zero",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Drill Press 20\" - Powermatic\nSummary:  Angle on table won’t lock at zero\nAdditional Info:  I tilted the drill press table to make a 45 degree hole then returned it to 0 and tightened the screw handle underneath the table, but the table tilts when pressure is put on it, not sure how to lock it down at 0, yellow tagged (thought I submitted this earlier today, but I guess it didn't post)\n\nDiscourse Link: https://yo.asmbly.org/t/12-7-2026-1819-woodshop-drill-press-20-powermatic/17015\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796689106407049\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/12-7-2026-1819-woodshop-drill-press-20-powermatic/17015",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1796689106407049",
-      "created": "2026-12-08T00:18:25.045Z"
     },
     {
       "id": "17tx4wxw1w4",
