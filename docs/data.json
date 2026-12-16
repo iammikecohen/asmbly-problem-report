@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-16T17:32:03.391Z",
+  "updated": "2026-12-16T17:46:25.541Z",
   "tasks": [
+    {
+      "id": "17tx4wxzg53",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Table Saw 1 - Sawstop",
+      "summary": "It won’t turn off!",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Table Saw 1 - Sawstop\nSummary:  It won’t turn off!\nAdditional Info:  Had to kill it with switch on side. Turning it back on reactivates blade regardless of it is in stop position \n\nDiscourse Link: https://yo.asmbly.org/t/12-16-2026-1124-woodshop-table-saw-1-sawstop/17054\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797442534499319\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-16-2026-1124-woodshop-table-saw-1-sawstop/17054",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797442534499319",
+      "created": "2026-12-16T17:35:33.576Z"
+    },
     {
       "id": "17tx4wxyw5c",
       "workspace": "Woodshop",
