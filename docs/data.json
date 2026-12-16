@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-16T19:16:45.353Z",
+  "updated": "2026-12-16T19:34:16.200Z",
   "tasks": [
+    {
+      "id": "17tx4wxzhev",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Laguna Swift CNC 5x10",
+      "summary": "Controller not working",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Swift CNC 5x10\nSummary:  Controller not working\nAdditional Info:  Controll freezing, not loading files, not starting job\n\nDiscourse Link: https://yo.asmbly.org/t/12-16-2026-1352-woodshop-laguna-swift-cnc-5x10/17055\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797448739959299\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-16-2026-1352-woodshop-laguna-swift-cnc-5x10/17055",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797448739959299",
+      "created": "2026-12-16T19:18:59.008Z"
+    },
     {
       "id": "17tx4wxzg53",
       "workspace": "Woodshop",
