@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-17T19:32:03.139Z",
+  "updated": "2026-12-17T19:46:27.371Z",
   "tasks": [
+    {
+      "id": "17tx4wxzr2v",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Edge Sander - South Bend",
+      "summary": "Doesn’t start",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Edge Sander - South Bend\nSummary:  Doesn’t start\nAdditional Info:  Power is on but belt isn’t moving \n\nDiscourse Link: https://yo.asmbly.org/t/12-17-2026-1338-woodshop-edge-sander-south-bend/17066\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797535965349869\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-17-2026-1338-woodshop-edge-sander-south-bend/17066",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797535965349869",
+      "created": "2026-12-17T19:32:44.371Z"
+    },
     {
       "id": "17tx4wxzkz6",
       "workspace": "Woodshop",
