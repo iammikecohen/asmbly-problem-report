@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-17T07:02:43.682Z",
+  "updated": "2026-12-17T07:17:29.562Z",
   "tasks": [
+    {
+      "id": "17tx4wxzkz6",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Laguna Small CNC",
+      "summary": "Machine won’t read any flash drives",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Laguna Small CNC\nSummary:  Machine won’t read any flash drives\nAdditional Info:  Tried to get it to read for an hour and could not\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797491306114659\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797491306114659",
+      "created": "2026-12-17T07:08:25.550Z"
+    },
     {
       "id": "17tx4wxzk57",
       "workspace": "Uncategorized",
