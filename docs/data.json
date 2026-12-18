@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-18T16:46:30.727Z",
+  "updated": "2026-12-18T17:02:47.619Z",
   "tasks": [
+    {
+      "id": "17tx4wxzxf7",
+      "workspace": "Lasers",
+      "workspace_slug": "lasers",
+      "equipment": "Tarkin",
+      "summary": "laser does not laser",
+      "description": "Problem Type: Equipment\nWorkspace:  Lasers\nAsset:  Tarkin\nSummary:  laser does not laser\nAdditional Info:  it was working fine earlier, but now it just has that red tracking light.  No super powerful laser.\n\nDiscourse Link: https://yo.asmbly.org/t/12-18-2026-1044-lasers-tarkin/17075\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797612471295629\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-18-2026-1044-lasers-tarkin/17075",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797612471295629",
+      "created": "2026-12-18T16:47:50.307Z"
+    },
     {
       "id": "17tx4wxzr2v",
       "workspace": "Woodshop",
