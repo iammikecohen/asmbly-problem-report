@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T02:31:41.444Z",
+  "updated": "2026-12-19T02:47:05.681Z",
   "tasks": [
+    {
+      "id": "17tx4wy00cr",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Mill - Precision Matthews 1054-TV",
+      "summary": "Fused aluminum on 1/2 cheap end mill",
+      "description": "Problem Type: Supplies\nWorkspace:  Metal Shop\nAsset:  Mill - Precision Matthews 1054-TV\nSummary:  Fused aluminum on 1/2 cheap end mill \nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797647790247179\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797647790247179",
+      "created": "2026-12-19T02:36:29.630Z"
+    },
     {
       "id": "17tx4wxzxf7",
       "workspace": "Lasers",
