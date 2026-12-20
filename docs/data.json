@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-20T18:47:59.616Z",
+  "updated": "2026-12-20T19:02:40.445Z",
   "tasks": [
+    {
+      "id": "17tx4wy06yz",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "Prusa MK3S+ - Apollo",
+      "summary": "Heatbed connection melted",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Prusa MK3S+ - Apollo\nSummary:  Heatbed connection melted\nAdditional Info:  \n\nDiscourse Link: https://yo.asmbly.org/t/12-20-2026-1219-3d-printing-prusa-mk3s-apollo/17081\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797792805991759\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-20-2026-1219-3d-printing-prusa-mk3s-apollo/17081",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797792805991759",
+      "created": "2026-12-20T18:53:24.995Z"
+    },
     {
       "id": "17tx4wy06d4",
       "workspace": "Electronics",
