@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T03:46:54.312Z",
+  "updated": "2026-12-20T04:03:07.938Z",
   "tasks": [
+    {
+      "id": "17tx4wy06d4",
+      "workspace": "Electronics",
+      "workspace_slug": "electronics",
+      "equipment": "Unknown Equipment",
+      "summary": "Missing Electronics equipment in list",
+      "description": "Problem Type: Other\nWorkspace:  Electronics\nAsset:  \nSummary:  Missing Electronics equipment in list\nAdditional Info:  There is no way to indicate what equipment we are referring to in this form when it comes to the electronics lab.\nWe could list some of the key devices or maybe categories.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797739030974269\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797739030974269",
+      "created": "2026-12-20T03:57:10.682Z"
+    },
+    {
+      "id": "17tx4wy06cg",
+      "workspace": "Electronics",
+      "workspace_slug": "electronics",
+      "equipment": "Other",
+      "summary": "Amscope Stereo Boom falls down",
+      "description": "Problem Type: Equipment\nWorkspace:  Electronics\nAsset:  Other\nSummary:  Amscope Stereo Boom falls down\nAdditional Info:  It may be a simple screw. I can take a look next week. But logging it here in case anyone has experience with it\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797738884123619\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797738884123619",
+      "created": "2026-12-20T03:54:43.711Z"
+    },
     {
       "id": "17tx4wy00cr",
       "workspace": "Uncategorized",
