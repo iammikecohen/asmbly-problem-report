@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T19:02:40.445Z",
+  "updated": "2026-12-20T19:16:41.513Z",
   "tasks": [
+    {
+      "id": "17tx4wy06zm",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Drill Press - Grizzly G0779 Gearhead",
+      "summary": "The chuck keeps falling off the taper",
+      "description": "Problem Type: Equipment\nWorkspace:  Metal Shop\nAsset:  Drill Press - Grizzly G0779 Gearhead\nSummary:  The chuck keeps falling off the taper\nAdditional Info:  I wasn't using it, but I observed that the chuck fell off the taper a couple of times while someone was using it.\n\nDiscourse Link: https://yo.asmbly.org/t/12-20-2026-1334-metal-shop-drill-press-grizzly-g0779-gearhead/17083\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797793961129589\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-20-2026-1334-metal-shop-drill-press-grizzly-g0779-gearhead/17083",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797793961129589",
+      "created": "2026-12-20T19:12:40.364Z"
+    },
+    {
+      "id": "17tx4wy06zh",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Metal Lathe - Grizzly",
+      "summary": "Future Metal Lathe Maintenance Items",
+      "description": "Problem Type: Equipment\nWorkspace:  Metal Shop\nAsset:  Metal Lathe - Grizzly\nSummary:  Future Metal Lathe Maintenance Items\nAdditional Info:  1. The half nut lever seems loose, and seemed to be almost engaging, or otherwise causing problems when engaging the feed.\n\n2. The dial with the markings on the compound is too loose, and can wiggle around about one markings worth the on the dial.\n\nDiscourse Link: https://yo.asmbly.org/t/12-20-2026-1342-metal-shop-metal-lathe-grizzly/17082\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797793789714299\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-20-2026-1342-metal-shop-metal-lathe-grizzly/17082",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797793789714299",
+      "created": "2026-12-20T19:09:48.174Z"
+    },
     {
       "id": "17tx4wy06yz",
       "workspace": "3D Printing",
