@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-22T03:03:13.101Z",
+  "updated": "2026-12-22T03:17:54.199Z",
   "tasks": [
+    {
+      "id": "17tx4wy0dyz",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "Elegoo Resin Printer - Dione",
+      "summary": "Punctured resin tank, resin in machine",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Elegoo Resin Printer - Dione\nSummary:  Punctured resin tank, resin in machine\nAdditional Info:  We punctured the resin tank during class as we're removing a failed print, then resin got into the machine which require a deep cleaning. \nI'll find time this week to do it, I'll need to open up the machine to get to the electronics.\n\nDiscourse Link: https://yo.asmbly.org/t/12-21-2026-2144-3d-printing-elegoo-resin-printer-dione/17089\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797908812728159\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-21-2026-2144-3d-printing-elegoo-resin-printer-dione/17089",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797908812728159",
+      "created": "2026-12-22T03:06:51.887Z"
+    },
     {
       "id": "17tx4wy06zh",
       "workspace": "Uncategorized",
