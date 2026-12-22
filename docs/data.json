@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-22T22:31:57.048Z",
+  "updated": "2026-12-22T22:46:54.111Z",
   "tasks": [
+    {
+      "id": "17tx4wy0jvr",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Oscillating Spindle Sander - Delta",
+      "summary": "The sandpaper slide off from the spindle",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Oscillating Spindle Sander - Delta\nSummary:  The sandpaper slide off from the spindle\nAdditional Info:  the sandpaper blocked the places to change spindle size \n\nDiscourse Link: https://yo.asmbly.org/t/12-22-2026-1618-woodshop-oscillating-spindle-sander-delta/17092\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797978865869359\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-22-2026-1618-woodshop-oscillating-spindle-sander-delta/17092",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797978865869359",
+      "created": "2026-12-22T22:34:24.924Z"
+    },
     {
       "id": "17tx4wy0gqf",
       "workspace": "Ceramics",
