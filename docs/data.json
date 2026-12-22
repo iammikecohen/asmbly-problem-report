@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-22T16:46:21.545Z",
+  "updated": "2026-12-22T17:02:32.190Z",
   "tasks": [
+    {
+      "id": "17tx4wy0gqf",
+      "workspace": "Ceramics",
+      "workspace_slug": "ceramics",
+      "equipment": "Glazing Area",
+      "summary": "Wasabi glaze and painters plastic out",
+      "description": "Problem Type: Supplies\nWorkspace:  Ceramics\nAsset:  Glazing Area\nSummary:  Wasabi glaze and painters plastic out\nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797958409005799\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797958409005799",
+      "created": "2026-12-22T16:53:28.608Z"
+    },
     {
       "id": "17tx4wy0dyz",
       "workspace": "3D Printing",
