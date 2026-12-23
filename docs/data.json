@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-23T02:04:36.906Z",
+  "updated": "2026-12-23T02:19:55.516Z",
   "tasks": [
+    {
+      "id": "17tx4wy0k34",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "14\" Bandsaw 2 - Grizzly",
+      "summary": "Every thing looks fine but no power.",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Every thing looks fine but no power.\nAdditional Info:  Band saw 1 works fine using the exact same procedures.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797992266348829\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797992266348829",
+      "created": "2026-12-23T02:17:45.875Z"
+    },
     {
       "id": "17tx4wy0jvr",
       "workspace": "Woodshop",
