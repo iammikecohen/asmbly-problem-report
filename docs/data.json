@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-27T23:16:38.493Z",
+  "updated": "2026-12-27T23:32:07.950Z",
   "tasks": [
+    {
+      "id": "17tx4wy0xyj",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Wood Lathe - Laguna Revo 12/16 - Bert",
+      "summary": "My bushing is stuck on the pen mandrel.",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Wood Lathe - Laguna Revo 12/16 - Bert\nSummary:  My bushing is stuck on the pen mandrel. \nAdditional Info:  Im using the mandrel saver, it doesnt look warped or bent...\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798413411978779\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798413411978779",
+      "created": "2026-12-27T23:16:51.506Z"
+    },
     {
       "id": "17tx4wy0x9v",
       "workspace": "Ceramics",
