@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-28T17:46:40.237Z",
+  "updated": "2026-12-28T18:03:19.672Z",
   "tasks": [
+    {
+      "id": "17tx4wy10tb",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "Prusa MK3S+ - Sun Wukong",
+      "summary": "Thermal anomaly error",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Prusa MK3S+ - Sun Wukong\nSummary:  Thermal anomaly error\nAdditional Info:  \n\nDiscourse Link: https://yo.asmbly.org/t/12-28-2026-1146-3d-printing-prusa-mk3s-sun-wukong/17101\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798480493851129\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-28-2026-1146-3d-printing-prusa-mk3s-sun-wukong/17101",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798480493851129",
+      "created": "2026-12-28T17:54:52.488Z"
+    },
     {
       "id": "17tx4wy0y20",
       "workspace": "Woodshop",
