@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:46:29.109Z",
+  "updated": "2026-12-28T15:02:54.131Z",
   "tasks": [
     {
       "id": "17tx4wy0y20",
@@ -528,18 +528,6 @@
       "discourse_url": "https://yo.asmbly.org/t/11-22-2026-1335-lasers-dorian/16927",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795375964286649",
       "created": "2026-11-22T19:32:43.201Z"
-    },
-    {
-      "id": "17tx4wxt2d3",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Other",
-      "summary": "Woodshop garage door doesn't work",
-      "description": "Problem Type: Facilities\nWorkspace:  Woodshop\nAsset:  Other\nSummary:  Woodshop garage door doesn't work\nAdditional Info:  It can be opened and close manually. Maybe the e-stop got pulled?\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795375547230069\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1795375547230069",
-      "created": "2026-11-22T19:25:46.769Z"
     },
     {
       "id": "17tx4wxt2b4",
