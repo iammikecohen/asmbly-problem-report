@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:46:38.965Z",
+  "updated": "2026-12-30T17:02:32.241Z",
   "tasks": [
     {
       "id": "17tx4wy19tv",
@@ -38,18 +38,6 @@
       "created": "2026-12-30T00:57:53.333Z"
     },
     {
-      "id": "17tx4wy198p",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "14\" Bandsaw 2 - Grizzly",
-      "summary": "Blade extremely dull",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Blade extremely dull \nAdditional Info:  \n\nDiscourse Link: https://yo.asmbly.org/t/12-29-2026-1726-woodshop-14-bandsaw-2-grizzly/17104\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798586553408939\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "https://yo.asmbly.org/t/12-29-2026-1726-woodshop-14-bandsaw-2-grizzly/17104",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798586553408939",
-      "created": "2026-12-29T23:22:32.491Z"
-    },
-    {
       "id": "17tx4wy18n4",
       "workspace": "Woodshop",
       "workspace_slug": "woodshop",
@@ -84,18 +72,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798413411978779",
       "created": "2026-12-27T23:16:51.506Z"
-    },
-    {
-      "id": "17tx4wy0x9v",
-      "workspace": "Ceramics",
-      "workspace_slug": "ceramics",
-      "equipment": "Unknown Equipment",
-      "summary": "No floating blue glaze",
-      "description": "Problem Type: Supplies\nWorkspace:  Ceramics\nAsset:  \nSummary:  No floating blue glaze\nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798335175826019\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798335175826019",
-      "created": "2026-12-27T01:32:55.480Z"
     },
     {
       "id": "17tx4wy0tzj",
