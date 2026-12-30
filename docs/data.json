@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:46:40.094Z",
+  "updated": "2026-12-30T22:02:30.770Z",
   "tasks": [
     {
       "id": "17tx4wy19fv",
@@ -12,18 +12,6 @@
       "discourse_url": "https://yo.asmbly.org/t/12-29-2026-2130-3d-printing-elegoo-resin-printer-tethys/17105",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798599998362579",
       "created": "2026-12-30T03:06:36.768Z"
-    },
-    {
-      "id": "17tx4wy19bh",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Belt Sander - Large 36\" Powermatic",
-      "summary": "Not able to use the machine",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Belt Sander - Large 36\" Powermatic\nSummary:  Not able to use the machine \nAdditional Info:  The machine turns on, but I’m not able to measure the thickness of the board,  nor will the belts turn on.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798592273807969\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798592273807969",
-      "created": "2026-12-30T00:57:53.333Z"
     },
     {
       "id": "17tx4wy18n4",
@@ -48,42 +36,6 @@
       "discourse_url": "https://yo.asmbly.org/t/12-28-2026-1146-3d-printing-prusa-mk3s-sun-wukong/17101",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798480493851129",
       "created": "2026-12-28T17:54:52.488Z"
-    },
-    {
-      "id": "17tx4wy0xyj",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Wood Lathe - Laguna Revo 12/16 - Bert",
-      "summary": "My bushing is stuck on the pen mandrel.",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Wood Lathe - Laguna Revo 12/16 - Bert\nSummary:  My bushing is stuck on the pen mandrel. \nAdditional Info:  Im using the mandrel saver, it doesnt look warped or bent...\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798413411978779\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798413411978779",
-      "created": "2026-12-27T23:16:51.506Z"
-    },
-    {
-      "id": "17tx4wy0tzj",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "14\" Bandsaw 1 - Grizzly",
-      "summary": "Blade is broken",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 1 - Grizzly\nSummary:  Blade is broken\nAdditional Info:  \n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798068995474519\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798068995474519",
-      "created": "2026-12-23T23:36:35.125Z"
-    },
-    {
-      "id": "17tx4wy0k34",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "14\" Bandsaw 2 - Grizzly",
-      "summary": "Every thing looks fine but no power.",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Every thing looks fine but no power.\nAdditional Info:  Band saw 1 works fine using the exact same procedures.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797992266348829\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797992266348829",
-      "created": "2026-12-23T02:17:45.875Z"
     },
     {
       "id": "17tx4wy0jvr",
@@ -242,18 +194,6 @@
       "created": "2026-12-16T17:35:33.576Z"
     },
     {
-      "id": "17tx4wxyw5c",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "14\" Bandsaw 2 - Grizzly",
-      "summary": "Blast Gate stays open",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  14\" Bandsaw 2 - Grizzly\nSummary:  Blast Gate stays open\nAdditional Info:  Despite the toll turning on or off, the gate always stays open. I don't see any movement with it.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797285259422029\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797285259422029",
-      "created": "2026-12-14T21:54:19.062Z"
-    },
-    {
       "id": "17tx4wxyqk7",
       "workspace": "Woodshop",
       "workspace_slug": "woodshop",
@@ -264,18 +204,6 @@
       "discourse_url": "Opted Out. Slack notification Only.",
       "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797261109535199",
       "created": "2026-12-14T15:11:49.196Z"
-    },
-    {
-      "id": "17tx4wxyqau",
-      "workspace": "Woodshop",
-      "workspace_slug": "woodshop",
-      "equipment": "Edge Sander - South Bend",
-      "summary": "belt",
-      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Edge Sander - South Bend\nSummary:  belt\nAdditional Info:  found belt ripped during sander class, part of belt was over behind small CNC, also left dirty and covered in saw dust\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797260911471849\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
-      "status": "Open",
-      "discourse_url": "Opted Out. Slack notification Only.",
-      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1797260911471849",
-      "created": "2026-12-14T15:08:31.065Z"
     },
     {
       "id": "17tx4wxykdh",
