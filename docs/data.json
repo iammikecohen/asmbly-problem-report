@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-30T03:03:09.314Z",
+  "updated": "2026-12-30T03:19:28.652Z",
   "tasks": [
+    {
+      "id": "17tx4wy19fv",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "Elegoo Resin Printer - Tethys",
+      "summary": "Seems like a tank puncture",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  Elegoo Resin Printer - Tethys\nSummary:  Seems like a tank puncture\nAdditional Info:  Im cleaning up the resin but I dont know if the resin has damaged anything. Everything is still powered on at least.\n\nDiscourse Link: https://yo.asmbly.org/t/12-29-2026-2130-3d-printing-elegoo-resin-printer-tethys/17105\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798599998362579\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-29-2026-2130-3d-printing-elegoo-resin-printer-tethys/17105",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798599998362579",
+      "created": "2026-12-30T03:06:36.768Z"
+    },
     {
       "id": "17tx4wy19bh",
       "workspace": "Woodshop",
