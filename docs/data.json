@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-31T03:19:05.126Z",
+  "updated": "2026-12-31T03:32:37.636Z",
   "tasks": [
+    {
+      "id": "17tx4wy1edk",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Router Table, Router and lift",
+      "summary": "Missing sign. Also bad speed and lift.",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Router Table, Router and lift\nSummary:  Missing sign. Also bad speed and lift.\nAdditional Info:  The sign explaining how to attach bits is gone. Also, I’m pretty sure it’s running a bit under speed. And then lift lock is still bad, almost useless.\n\nDiscourse Link: https://yo.asmbly.org/t/12-30-2026-2117-woodshop-router-table-router-and-lift/17114\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687764348399\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-30-2026-2117-woodshop-router-table-router-and-lift/17114",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687764348399",
+      "created": "2026-12-31T03:29:23.523Z"
+    },
+    {
+      "id": "17tx4wy1ed3",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Drill Press 20\" - Powermatic",
+      "summary": "Dust cover missing",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Drill Press 20\" - Powermatic\nSummary:  Dust cover missing\nAdditional Info:  The black wood dust cover that protects that tracks in the base of the drill press is completely missing. I don’t see it anywhere.\n\nDiscourse Link: https://yo.asmbly.org/t/12-30-2026-2148-woodshop-drill-press-20-powermatic/17113\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687374268699\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-30-2026-2148-woodshop-drill-press-20-powermatic/17113",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687374268699",
+      "created": "2026-12-31T03:22:53.431Z"
+    },
+    {
+      "id": "17tx4wy1ecx",
+      "workspace": "Woodshop",
+      "workspace_slug": "woodshop",
+      "equipment": "Drill Press - Grizzly G0779 Gearhead",
+      "summary": "Fence clamps are stripped.",
+      "description": "Problem Type: Equipment\nWorkspace:  Woodshop\nAsset:  Drill Press - Grizzly G0779 Gearhead\nSummary:  Fence clamps are stripped.\nAdditional Info:  The nuts that let you clamp down the fence are stripped and won’t hold the fence in place. The whole mechanism is wonky and should probably be re-engineered.\n\nDiscourse Link: https://yo.asmbly.org/t/12-30-2026-2127-woodshop-drill-press-grizzly-g0779-gearhead/17112\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687233853639\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-30-2026-2127-woodshop-drill-press-grizzly-g0779-gearhead/17112",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687233853639",
+      "created": "2026-12-31T03:20:33.070Z"
+    },
+    {
+      "id": "17tx4wy1ecw",
+      "workspace": "Uncategorized",
+      "workspace_slug": "uncategorized",
+      "equipment": "Mill - Precision Matthews 1054-TV",
+      "summary": "Tramming is off.",
+      "description": "Problem Type: Equipment\nWorkspace:  Metal Shop\nAsset:  Mill - Precision Matthews 1054-TV\nSummary:  Tramming is off.\nAdditional Info:  I discovered during class that the mill tramming is badly off. It needs to be adjusted ASAP. (I can do it Saturday if no one else does it sooner.)\n\nDiscourse Link: https://yo.asmbly.org/t/12-30-2026-2152-metal-shop-mill-precision-matthews-1054-tv/17111\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687139581859\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "https://yo.asmbly.org/t/12-30-2026-2152-metal-shop-mill-precision-matthews-1054-tv/17111",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798687139581859",
+      "created": "2026-12-31T03:18:58.726Z"
+    },
     {
       "id": "17tx4wy1dvh",
       "workspace": "Woodshop",
