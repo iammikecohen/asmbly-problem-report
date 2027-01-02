@@ -1,6 +1,18 @@
 {
-  "updated": "2027-01-02T13:46:21.767Z",
+  "updated": "2027-01-02T14:02:51.628Z",
   "tasks": [
+    {
+      "id": "17tx4wy1kkq",
+      "workspace": "3D Printing",
+      "workspace_slug": "3d-printing",
+      "equipment": "BambuLabs P1S - Hanuman",
+      "summary": "Print will not connect to lobby computer",
+      "description": "Problem Type: Equipment\nWorkspace:  3D Printing\nAsset:  BambuLabs P1S - Hanuman\nSummary:  Print will not connect to lobby computer\nAdditional Info:  I tried power cycling the printer and power cycling bamboo studio. It is effecting both lobby computers.\n\nDiscourse Link: Opted Out. Slack notification Only.\nSlack Post: https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798898449691249\n\n_Report generated from a filing. This report has also been sent to Asmbly staff, leadership, and space leads with any contact info that was provided. Provide additional photos or resources here to help. When the problem is resolved, ensure it is marked._",
+      "status": "Open",
+      "discourse_url": "Opted Out. Slack notification Only.",
+      "slack_url": "https://asmbly-makerspace.slack.com/archives/C063LH7MB45/p1798898449691249",
+      "created": "2027-01-02T14:00:48.838Z"
+    },
     {
       "id": "17tx4wy1edk",
       "workspace": "Woodshop",
